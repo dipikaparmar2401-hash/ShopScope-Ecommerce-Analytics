@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and tooling caches
+.pytest_cache/
+.cache/
+cache/
+.streamlit/cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit secrets and local overrides
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local logs and exports
+*.log
+
+# Large raw CSV datasets (prevent pushing large files to GitHub)
+*.csv
+processed/*.csv
+
+# Local data extracts; retain the versioned deployment Parquet source.
+*.parquet
+!data/parquet/*.parquet
+*.db
+*.sqlite
+*.sqlite3
+*.feather
+*.h5
+*.hdf5

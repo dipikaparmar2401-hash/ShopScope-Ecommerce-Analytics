@@ -1,0 +1,10 @@
+# Streamlit 1.57 switches its default server from Tornado to Starlette.
+# Keep Streamlit's Tornado server as the default until the reported ASGI failures are resolved.
+streamlit==1.56.0
+pandas==3.0.3
+numpy==2.4.4
+plotly==7.0.0
+pyarrow==24.0.0
+
+# Test suite
+pytest==9.1.1
